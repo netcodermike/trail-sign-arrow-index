@@ -1,0 +1,76 @@
+{
+  "junctions": [
+    {
+      "id": "Gate",
+      "routes": [
+        {
+          "destination": "Lookout",
+          "direction": "NE"
+        },
+        {
+          "destination": "Spring",
+          "direction": "W"
+        }
+      ]
+    },
+    {
+      "id": "Mill",
+      "routes": [
+        {
+          "destination": "Gate",
+          "direction": "S"
+        },
+        {
+          "destination": "Bridle",
+          "direction": "E"
+        }
+      ]
+    },
+    {
+      "id": "Lookout",
+      "routes": [
+        {
+          "destination": "Gate",
+          "direction": "SW"
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "junction": "Gate",
+      "destination": "Lookout",
+      "direction": "E"
+    },
+    {
+      "junction": "Gate",
+      "destination": "Spring",
+      "direction": "w"
+    },
+    {
+      "junction": "Gate",
+      "destination": "Spring",
+      "direction": "W"
+    },
+    {
+      "junction": "Mill",
+      "destination": "Gate",
+      "direction": "S"
+    },
+    {
+      "junction": "Mill",
+      "destination": "Meadow",
+      "direction": "N"
+    },
+    {
+      "junction": "Lost",
+      "destination": "Gate",
+      "direction": "W"
+    },
+    {
+      "junction": "Lookout",
+      "destination": "Gate",
+      "direction": "SW"
+    }
+  ]
+}

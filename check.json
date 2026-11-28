@@ -1,0 +1,56 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "planned_routes": 5,
+    "correctly_marked_routes": 3,
+    "missing_or_incorrect": [
+      {
+        "junction": "Gate",
+        "destination": "Lookout",
+        "expected": "NE"
+      },
+      {
+        "junction": "Mill",
+        "destination": "Bridle",
+        "expected": "E"
+      }
+    ],
+    "wrong_arrows": [
+      {
+        "row": 1,
+        "junction": "Gate",
+        "destination": "Lookout",
+        "actual": "E",
+        "expected": "NE"
+      }
+    ],
+    "unplanned_signs": [
+      {
+        "row": 5,
+        "junction": "Mill",
+        "destination": "Meadow",
+        "direction": "N",
+        "reason": "unplanned route"
+      },
+      {
+        "row": 6,
+        "junction": "Lost",
+        "destination": "Gate",
+        "direction": "W",
+        "reason": "unknown junction"
+      }
+    ],
+    "duplicates": [
+      {
+        "first_row": 2,
+        "duplicate_row": 3,
+        "junction": "Gate",
+        "destination": "Spring",
+        "direction": "W"
+      }
+    ]
+  }
+}
