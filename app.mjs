@@ -62,6 +62,9 @@ function analyze(data) {
   }
 
   return {
+    junctions_to_revisit: [...new Set([
+      ...planned.filter(route => !marked.has(route)), ...wrongArrows, ...unplanned, ...duplicates,
+    ].map(row => row.junction))].sort(),
     planned_routes: planned.length,
     correctly_marked_routes: marked.size,
     missing_or_incorrect: planned.filter(route => !marked.has(route)),
@@ -73,7 +76,7 @@ function analyze(data) {
 
 try {
   if (process.argv.length !== 3) throw new Error('Usage: node app.mjs input.json')
-  console.log(JSON.stringify(analyze(JSON.parse(readFileSync(process.argv[2], 'utf8')))))
+  console.log(JSON.stringify(analyze(JSON.parse(readFileSync(process.argv[2], 'utf8').replace(/^\uFEFF/, '')))))
 } catch (error) {
   console.error(error.message)
   process.exitCode = 2

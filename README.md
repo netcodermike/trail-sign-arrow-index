@@ -19,3 +19,7 @@ Supply the approved outgoing routes for each junction and one inventory entry pe
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `junctions_to_revisit`
+
+Group missing, incorrect, duplicate and unplanned signs into a sorted list of junctions needing a visit. JSON input supports UTF-8 with or without a byte order mark.
